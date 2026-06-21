@@ -82,7 +82,7 @@ NovaVideoKit/
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/iklite/NovaVideoView.git
+   git clone https://github.com/iklite/NovaVideoKit.git
 ```
 
 1. Open in Android Studio (or your favourite IDE)
