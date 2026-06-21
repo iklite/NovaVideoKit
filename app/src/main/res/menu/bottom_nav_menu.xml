@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_player"
+        android:title="@string/player" />
+    <item
+        android:id="@+id/nav_filters"
+        android:title="@string/filters" />
+    <item
+        android:id="@+id/nav_export"
+        android:title="@string/export" />
+    <item
+        android:id="@+id/nav_voice_over"
+        android:title="@string/voice_over" />
+</menu>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Nova Reel</string>
+    <string name="player">Player</string>
+    <string name="filters">Filters</string>
+    <string name="export">Export</string>
+    <string name="voice_over">Voice Over</string>
+    <string name="play">Play</string>
+    <string name="pause">Pause</string>
+    <string name="start_export">Start Export</string>
+    <string name="exporting">Exporting…</string>
+    <string name="done">Done</string>
+    <string name="error">Error</string>
+</resources>

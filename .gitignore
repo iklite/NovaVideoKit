@@ -1,0 +1,34 @@
+# ── IDE & OS generated ─────────────────────────────────
+*.iml
+.DS_Store
+/.idea/caches/build_file_checksums.ser
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+
+# ── Gradle ─────────────────────────────────────────────
+.gradle/
+/build/
+/app/build/
+/library/build/
+
+# ── Android / Build outputs ────────────────────────────
+*.apk
+*.aab
+*.dex
+*.class
+bin/
+gen/
+out/
+
+# ── Local configuration ────────────────────────────────
+/local.properties
+/captures
+/.navigation
+
+# ── Native / external builds (future‑proof) ────────────
+.externalNativeBuild/
+.cxx/
+
+# ── Logs & temp files ──────────────────────────────────
+*.log

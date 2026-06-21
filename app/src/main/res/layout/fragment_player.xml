@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/nova_darkest">
+
+    <FrameLayout
+        android:id="@+id/nova_video_container"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <!-- Controls overlay -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_gravity="bottom"
+        android:padding="16dp"
+        android:background="@drawable/controls_background">
+
+        <TextView
+            android:id="@+id/status_text"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Select a video file"
+            android:textColor="@color/nova_on_surface"
+            android:textSize="14sp"
+            android:gravity="center"
+            android:layout_marginBottom="8dp"/>
+
+        <SeekBar
+            android:id="@+id/seekbar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:progressTint="@color/nova_teal"
+            android:thumbTint="@color/nova_teal" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:layout_marginTop="8dp">
+
+            <Button
+                android:id="@+id/btn_pick_video"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                style="@style/Widget.NovaReel.Button"
+                android:text="Video"
+                app:icon="@drawable/ic_play_arrow_24dp"
+                app:iconTint="@color/nova_teal" />
+
+            <Button
+                android:id="@+id/btn_pick_subtitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                style="@style/Widget.NovaReel.Button"
+                android:text="Sub"
+                app:icon="@drawable/ic_add_24dp"
+                app:iconTint="@color/nova_teal" />
+
+            <Button
+                android:id="@+id/btn_pick_voiceover"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                style="@style/Widget.NovaReel.Button"
+                android:text="Voice"
+                app:icon="@drawable/ic_mic_24dp"
+                app:iconTint="@color/nova_teal" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:layout_marginTop="12dp">
+
+            <Button
+                android:id="@+id/btn_play_pause"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                style="@style/Widget.NovaReel.PlayButton"
+                android:text="@string/play" />
+
+            <CheckBox
+                android:id="@+id/cb_grayscale"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Grayscale"
+                android:textColor="@color/nova_on_surface"
+                android:layout_marginStart="8dp"/>
+
+            <CheckBox
+                android:id="@+id/cb_vignette"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Vignette"
+                android:textColor="@color/nova_on_surface"
+                android:layout_marginStart="8dp"/>
+        </LinearLayout>
+    </LinearLayout>
+</FrameLayout>

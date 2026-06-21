@@ -1,0 +1,53 @@
+apply plugin: 'com.android.application'
+
+android {
+    namespace = "com.ikechi.studio.novareel"
+    compileSdk = 35
+
+    defaultConfig {
+        applicationId "com.ikechi.studio.novareel"
+        minSdk = 23
+        targetSdk = 35
+        versionCode = 1
+        versionName = "1.0"
+        testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'),
+                    'proguard-rules.pro'
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+
+    buildFeatures {
+        buildConfig = true
+    }
+}
+
+dependencies {
+    // NovaVideoKit engine (local library)
+    implementation project(':library')
+
+    // AndroidX
+    implementation 'androidx.appcompat:appcompat:1.7.0'
+
+    // Material Components
+    implementation 'com.google.android.material:material:1.12.0'
+
+    // MPAndroidChart – real‑time audio spectrum in VoiceOverFragment
+    implementation 'com.github.PhilJay:MPAndroidChart:v3.1.0'
+
+    // Unit Testing
+    testImplementation 'junit:junit:4.13.2'
+
+    // Android Testing
+    androidTestImplementation 'androidx.test.ext:junit:1.2.1'
+    androidTestImplementation 'androidx.test.espresso:espresso-core:3.6.1'
+}

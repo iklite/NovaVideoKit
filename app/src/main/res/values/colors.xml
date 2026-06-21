@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="nova_purple">#BB86FC</color>
+    <color name="nova_deep_purple">#6200EE</color>
+    <color name="nova_teal">#03DAC5</color>
+    <color name="nova_teal_dark">#018786</color>
+    <color name="nova_darkest">#121212</color>
+    <color name="nova_dark">#1E1E1E</color>
+    <color name="nova_surface">#2C2C2C</color>
+    <color name="nova_on_surface">#E0E0E0</color>
+    <color name="nova_white">#FFFFFF</color>
+</resources>
